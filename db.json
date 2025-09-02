@@ -1,0 +1,121 @@
+{
+  "essays": [
+    {
+      "title": "Why am i an atheist",
+      "author": "bhagat singh",
+      "why": "good",
+      "sourceType": "text",
+      "source": "Recommend an Essay\n\n📖 Title*\nThe gem you discovered.\nEnter the exact title of the essay you want to recommend.\n\n✍️ Author*\nThe voice behind it.\nWho wrote this piece? Add their name so others can explore more of their work.\n\n💭 Why it belongs here*\nWhat makes it worth passing on.\nDid this essay shift the way you see the world? Capture something you'd always felt but never expressed? Or simply contain a line you can't get out of your head? Tell us why it matters, and why you think others should read it too.\n\n📚 Source Type*\nChoose one:\n\nLink\n\nText\n\nBoth\n\n🔗 URL*\nSo others can read.\nShare the link to the essay (if it's available online).\n\n🎭 Your Name (Optional)\nHow would you like to be credited?\nYou can use your real name, a pseudonym, or leave it blank to stay anonymous.\n\n[Submit Recommendation]",
+      "pseudonym": "",
+      "id": "d3f37fd8-a801-4ca5-bbf0-8a89ad5eef6c",
+      "createdAt": 1756837509606
+    },
+    {
+      "id": "1",
+      "title": "On Writing Well",
+      "author": "William Zinsser",
+      "why": "This essay completely changed how I approach writing. Zinsser's advice on clarity and simplicity is timeless. Every writer should read this.",
+      "sourceType": "link",
+      "source": "https://example.com/on-writing-well",
+      "pseudonym": "BookLover",
+      "createdAt": 1756837200000
+    },
+    {
+      "id": "2",
+      "title": "The Death of the Moth",
+      "author": "Virginia Woolf",
+      "why": "Woolf's meditation on life and death through the observation of a simple moth is breathtaking. The way she finds profound meaning in small moments is masterful.",
+      "sourceType": "text",
+      "source": "It was a pleasant morning, mid-September, mild, benignant, yet with a keener breath than that of the summer months. The plough had already scored the field opposite the window, and where the share had been, the earth was pressed flat and gleamed with moisture. Such vigour came rolling in from the fields and the down beyond that it was difficult to keep the eyes strictly turned upon the book. The rooks too were keeping one of their annual festivities; soaring round the tree tops until it looked as if a vast net with thousands of black knots in it had been cast up into the air; which, after a few moments sank slowly down upon the trees until every twig seemed to have a knot at the end of it. Then, suddenly, the net would be thrown into the air again in a wider circle this time, with the utmost clamour and vociferation, as though to be thrown into the air and settle slowly down upon the tree tops were a tremendously exciting experience.",
+      "pseudonym": "LiteraryMind",
+      "createdAt": 1756837100000
+    },
+    {
+      "id": "3",
+      "title": "The Myth of Sisyphus",
+      "author": "Albert Camus",
+      "why": "Camus explores the absurdity of human existence and why we must imagine Sisyphus happy. This essay challenged my understanding of meaning and purpose in life.",
+      "sourceType": "both",
+      "source": "https://example.com/myth-of-sisyphus",
+      "pseudonym": "PhilosophyStudent",
+      "createdAt": 1756837000000
+    },
+    {
+      "id": "4",
+      "title": "Politics and the English Language",
+      "author": "George Orwell",
+      "why": "Orwell's critique of political language is more relevant today than ever. His six rules for clear writing should be mandatory reading for everyone.",
+      "sourceType": "link",
+      "source": "https://example.com/politics-english-language",
+      "pseudonym": "",
+      "createdAt": 1756836900000
+    },
+    {
+      "id": "5",
+      "title": "A Room of One's Own",
+      "author": "Virginia Woolf",
+      "why": "Woolf's examination of women and fiction is brilliant. Her argument that a woman needs money and a room of her own to write fiction is still powerful today.",
+      "sourceType": "link",
+      "source": "https://example.com/room-of-ones-own",
+      "pseudonym": "FeministReader",
+      "createdAt": 1756836800000
+    },
+    {
+      "id": "6",
+      "title": "Walking",
+      "author": "Henry David Thoreau",
+      "why": "Thoreau's meditation on walking and wilderness speaks to something deep in the human spirit. His observations about nature and solitude are profound.",
+      "sourceType": "text",
+      "source": "I wish to speak a word for Nature, for absolute freedom and wildness, as contrasted with a freedom and culture merely civil—to regard man as an inhabitant, or a part and parcel of Nature, rather than a member of society. I wish to make an extreme statement, if so I may make an emphatic one, for there are enough champions of civilization: the minister and the school committee and every one of you will take care of that. I have met with but one or two persons in the course of my life who understood the art of Walking, that is, of taking walks—who had a genius, so to speak, for SAUNTERING, which word is beautifully derived \"from idle people who roved about the country, in the Middle Ages, and asked charity, under pretense of going à la Sainte Terre,\" to the Holy Land, till the children exclaimed, \"There goes a Sainte-Terrer\" a Saunterer, a Holy-Lander.",
+      "pseudonym": "NatureLover",
+      "createdAt": 1756836700000
+    },
+    {
+      "title": "THE GOD",
+      "author": "bhagat singh",
+      "why": "GOOD",
+      "sourceType": "text",
+      "source": "Recommend an Essay  📖 Title* The gem you discovered. Enter the exact title of the essay you want to recommend.  ✍️ Author* The voice behind it. Who wrote this piece? Add their name so others can explore more of their work.  💭 Why it belongs here* What makes it worth passing on. Did this essay shift the way you see the world? Capture something you’d always felt but never expressed? Or simply contain a line you can’t get out of your head? Tell us why it matters, and why you think others should read it too.  📚 Source Type* Choose one:  Link  Text  Both  🔗 URL* So others can read. Share the link to the essay (if it’s available online).  🎭 Your Name (Optional) How would you like to be credited? You can use your real name, a pseudonym, or leave it blank to stay anonymous.  [Submit Recommendation]",
+      "pseudonym": "sharon",
+      "id": "f3d80caa-8dae-4966-98af-bf83057ef34c",
+      "createdAt": 1756837931570
+    },
+    {
+      "title": "vw",
+      "author": "v",
+      "why": "v",
+      "source": "https://5b46ad3c-f560-46c3-963c-16e0110e585c-00-6zyiraqj0y5n.janeway.replit.dev/",
+      "pseudonym": "v",
+      "id": "c51147ff-b383-4902-9d73-52f06a35a9ed",
+      "createdAt": 1756838704070
+    },
+    {
+      "title": "cd",
+      "author": "csd",
+      "why": "cdcdscdscdcd",
+      "source": "https://5b46ad3c-f560-46c3-963c-16e0110e585c-00-6zyiraqj0y5n.janeway.replit.dev/",
+      "pseudonym": "sharon",
+      "id": "1ebec636-7be7-42ad-a9a7-7c9a91ba0833",
+      "createdAt": 1756839251172
+    },
+    {
+      "title": "hjm",
+      "author": "guigkguk",
+      "why": "tduyiuog",
+      "source": "https://5b46ad3c-f560-46c3-963c-16e0110e585c-00-6zyiraqj0y5n.janeway.replit.dev/",
+      "pseudonym": "hj",
+      "id": "6d34e493-7069-439c-9be5-fa861bd67335",
+      "createdAt": 1756839862337
+    },
+    {
+      "title": "the good guy",
+      "author": "sylvia",
+      "why": "https://5b46ad3c-f560-46c3-963c-16e0110e585c-00-6zyiraqj0y5n.janeway.replit.dev/",
+      "source": "afjka.;",
+      "pseudonym": "fasf",
+      "id": "4aa27e80-21ac-46e4-85e1-8f80c06ea3b3",
+      "createdAt": 1756840412843
+    }
+  ],
+  "users": []
+}
